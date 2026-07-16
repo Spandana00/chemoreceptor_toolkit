@@ -106,6 +106,6 @@ manually scaffold by scaffold.
   not validated against all scaffolds yet — tight tandem gene arrays may
   need a smaller threshold; very long real genes may need a larger one.
 
+---
 
-  Note#2: This README was written with the help of claude.ai, thanks claude
-
+**P.S.** This README was written with the help of claude.ai — thanks Claude.
