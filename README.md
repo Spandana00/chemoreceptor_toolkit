@@ -79,6 +79,21 @@ python3 blast_tag.py <family.gff3> <genome.fna> beetle_db <output_tagged.gff3>
 python3 cluster_genes.py <tagged.gff3> <output_prefix> [max_gap_bp]
 # max_gap_bp defaults to 50000 if omitted
 ```
+### Finding a specific candidate gene
+
+Candidate gene numbers (`candidate_gene=gene_N`) are assigned **globally
+across the entire GFF3**, not restarted per scaffold. This means while
+browsing one scaffold in Geneious you may see gene numbers jump (e.g. gene
+14 then gene 16) — the missing number isn't an error, it simply belongs to
+a different scaffold. To locate any specific gene number directly:
+
+```bash
+grep "candidate_gene=gene_N;" <clustered.gff3>
+```
+
+Replace `gene_N` with the number you're looking for (e.g. `gene_15`) — this
+prints every exon belonging to that gene along with its scaffold and
+coordinates.
 
 Import the resulting `*_clustered.gff3` files into Geneious on top of the
 NCBI genome assembly to see family, BLAST support, and candidate gene
