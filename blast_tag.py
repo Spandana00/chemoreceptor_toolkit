@@ -121,7 +121,10 @@ def main():
     print("Writing tagged GFF3...")
     write_tagged_gff(gff_path, top_hits, out_gff)
 
-    print(f"Done. Output: {out_gff}")
+    print("Cleaning up temporary files...")
+    os.remove(tmp_fasta)
+    os.remove(tmp_blast)
 
+    print(f"Done. Output: {out_gff}")
 if __name__ == "__main__":
     main()
