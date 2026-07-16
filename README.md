@@ -12,7 +12,7 @@ positives, and doesn't separate exon fragments into distinct candidate genes
 when multiple receptors sit close together on the same scaffold. This toolkit
 automates the first-pass triage so manual curation in Geneious starts from a
 much cleaner picture.
-
+👉 ** See [USAGE.md](USAGE.md) for a full step-by-step walkthrough.**
 ## Pipeline overview
 
 1. **`split_by_family.py`** — splits Sapphyre's combined GFF3 into three
