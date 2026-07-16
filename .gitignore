@@ -1,0 +1,11 @@
+# Large data files - not tracked
+*.fasta
+*.fna
+*.fa
+*.gff
+*.gff3
+*.tsv
+beetle_db.*
+tmp_*.fasta
+tmp_*.tsv
+*.regions.txt
